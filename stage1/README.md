@@ -11,6 +11,10 @@ python stage1/verify_results.py stage1/baseline --inspect-objects
 
 预期输出为 `500 per-question judgments and the summary were reproduced.`。第二条命令另列出以对象开头的 376 条输出中，首个完整对象单独作为调用时内容匹配的 132 个 ID，仅用于诊断。按 ID 对比各阶段，避免按生成顺序连接。编码统计见 [训练审计](baseline/training_stats.json)，单样本检查见 [LoRA 记录](baseline/lora_environment_probe.json)。训练语料、测试集、模型与虚拟环境由组员在本地准备。
 
+## 细粒度错误归因（选做）
+
+第二条命令还会输出 [七类统计与逐题 ID](baseline/object_analysis.json)。其中 `first_object_ids` 按首个对象的辅助判定分组，`trailing_text_ids` 标出对象之后还有额外文本的子集。132 题匹配中有 40 题存在续写。88 题仅凭首个对象无法覆盖所需次数，其中 42 题仍有后文。该统计独立于正式评分。可用 `--object-report 新文件.json` 导出结果。
+
 ## 文件与工作目录
 
 所有命令均从作业根目录运行，根目录包含 `LLM-Tune-Apply/`、`benchmark/`、`train/` 和 `models/`。课程发放的训练及评测数据已位于对应目录，保留原始文件。GitHub 项目克隆在 `LLM-Tune-Apply/`，上游提交为 `f64ee44d1ba7d3cf9022e857ac985b958e7cf0a9`。
