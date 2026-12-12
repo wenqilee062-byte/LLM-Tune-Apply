@@ -1,0 +1,78 @@
+{
+  "overall": {
+    "n": 500,
+    "correct": 27,
+    "format": 407,
+    "tool": 3,
+    "arguments": 23,
+    "count": 38,
+    "irrelevance": 2,
+    "accuracy": 0.054
+  },
+  "by_category": {
+    "simple": {
+      "n": 160,
+      "correct": 6,
+      "format": 152,
+      "tool": 0,
+      "arguments": 2,
+      "count": 0,
+      "irrelevance": 0,
+      "accuracy": 0.0375
+    },
+    "multiple": {
+      "n": 80,
+      "correct": 1,
+      "format": 61,
+      "tool": 0,
+      "arguments": 0,
+      "count": 18,
+      "irrelevance": 0,
+      "accuracy": 0.0125
+    },
+    "parallel": {
+      "n": 80,
+      "correct": 15,
+      "format": 51,
+      "tool": 0,
+      "arguments": 8,
+      "count": 6,
+      "irrelevance": 0,
+      "accuracy": 0.1875
+    },
+    "parallel_multiple": {
+      "n": 80,
+      "correct": 5,
+      "format": 45,
+      "tool": 3,
+      "arguments": 13,
+      "count": 14,
+      "irrelevance": 0,
+      "accuracy": 0.0625
+    },
+    "irrelevance": {
+      "n": 100,
+      "correct": 0,
+      "format": 98,
+      "tool": 0,
+      "arguments": 0,
+      "count": 0,
+      "irrelevance": 2,
+      "accuracy": 0.0
+    }
+  },
+  "by_detail": {
+    "argument_mismatch": 23,
+    "invalid_call_schema": 6,
+    "invalid_or_incomplete_array": 3,
+    "no_array_at_start": 398,
+    "too_few_calls": 16,
+    "too_many_calls": 22,
+    "unexpected_call": 2,
+    "wrong_tool_multiset": 3
+  },
+  "by_stop": {
+    "model_eos": 401,
+    "max_new_tokens": 99
+  }
+}

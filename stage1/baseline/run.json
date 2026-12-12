@@ -1,0 +1,61 @@
+{
+  "started": "2026-12-12T09:33:31.549366+08:00",
+  "split": "dev",
+  "expected_examples": 500,
+  "limit": null,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "model_sha256": {
+    "config.json": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+    "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model.safetensors": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "adapter": null,
+  "adapter_sha256": null,
+  "benchmark_sha256": {
+    "dev_questions.jsonl": "a92df6ffeef283d3a5d1655e0b9daad6ecb2889e6ccef42fe1edf90ebb1ab550",
+    "dev_answers.jsonl": "8e500a891061b5678c68effdbf921c5e65622a125df15841832211058df3d00b",
+    "system_prompt.txt": "23e44712c3fc879c5b0268df176bb30a24a6a480de416da9f92276fd1db9a267",
+    "user_message_format.txt": "3c31ae819ab1fa1d07d38efc7641325088c5bcbffcb18e964fd300a553284cf9"
+  },
+  "script_sha256": {
+    "evaluate.py": "ceeebc9546fdac5e908483106bc9ac5c23012565d602e58d005ca13edbf53f8d",
+    "protocol.py": "1c2a8856b779abf33886146823173181c7fcdd0688cbb05f5fb1f21e07886c6f"
+  },
+  "batch_size": 16,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "attention": "sdpa",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu126",
+    "transformers": "4.48.3",
+    "tokenizers": "0.21.1",
+    "safetensors": "0.5.3",
+    "peft": "0.15.2",
+    "accelerate": "1.6.0",
+    "huggingface-hub": "0.29.3"
+  },
+  "cuda_runtime": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "stop_tokens": {
+    "151643": "model_eos",
+    "151645": "assistant_end"
+  },
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 256
+  },
+  "model_load_and_setup_seconds": 9.384,
+  "status": "complete",
+  "finished": "2026-12-12T09:45:42.540284+08:00",
+  "inference_seconds": 730.522,
+  "peak_cuda_allocated_mib": 1546.11,
+  "peak_cuda_reserved_mib": 4326.0,
+  "export": "predictions_only"
+}

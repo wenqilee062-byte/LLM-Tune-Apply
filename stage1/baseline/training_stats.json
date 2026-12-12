@@ -1,0 +1,39 @@
+{
+  "splits": {
+    "initial_train": {
+      "rows": 2000,
+      "data_sha256": "9764fbd3444c9e9de2a4961f7a07b7c0401de6e8253e3bc37db8da12bb289dd4",
+      "ids_sha256": "32bbc084757acc746c3337209b83c49325460040aa92866b9d8cbd54429d3fcb",
+      "encoded_rows": 2000,
+      "min_sequence_tokens": 163,
+      "max_sequence_tokens": 2013,
+      "supervised_tokens": 83010
+    },
+    "validation": {
+      "rows": 200,
+      "data_sha256": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c",
+      "ids_sha256": "6d865c31659de278be05948b27856bce6a728e82fc1520a83efbb9b8c46d7eb5",
+      "encoded_rows": 200,
+      "min_sequence_tokens": 185,
+      "max_sequence_tokens": 1396,
+      "supervised_tokens": 7939
+    },
+    "extension_pool": {
+      "rows": 57758,
+      "data_sha256": "d26888bce35d0efa8dcb283bd3dd943cf63715f1cb8bea80cdf2983170dbe47f",
+      "ids_sha256": "8fbd7e9faf438a60c47058afdc43fec899456ee3ee0983e78ff26ac8c29fe25e"
+    }
+  },
+  "disjoint_source_rows": true,
+  "sample": {
+    "source": {
+      "line_1based": "1",
+      "row_index": "38",
+      "source_id": "38"
+    },
+    "masked_prefix_tokens": 236,
+    "supervised_tokens": 41,
+    "end_token": "<|im_end|>",
+    "end_token_id": 151645
+  }
+}

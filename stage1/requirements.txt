@@ -1,0 +1,7 @@
+# Install PyTorch 2.6.0 for your platform first; this run used the CUDA 12.6 wheel.
+transformers==4.48.3
+tokenizers==0.21.1
+huggingface-hub==0.29.3
+safetensors==0.5.3
+peft==0.15.2
+accelerate==1.6.0

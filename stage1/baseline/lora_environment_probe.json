@@ -1,0 +1,31 @@
+{
+  "purpose": "single-example forward and backward environment probe",
+  "seed": 42,
+  "training_export_line_1based": 1,
+  "optimizer_steps": 0,
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu126",
+    "transformers": "4.48.3",
+    "tokenizers": "0.21.1",
+    "safetensors": "0.5.3",
+    "peft": "0.15.2",
+    "accelerate": "1.6.0",
+    "huggingface-hub": "0.29.3"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "r": 8,
+  "lora_alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "dropout": 0.05,
+  "supervised_tokens": 41,
+  "loss": 0.895060658454895,
+  "trainable_parameters": 540672,
+  "total_parameters": 494573440,
+  "trainable_ratio": 0.0010932087254827108,
+  "all_trainable_gradients_finite": true
+}
